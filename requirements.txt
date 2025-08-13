@@ -7,3 +7,4 @@ pytest
 flask
 transformers
 torch
+streamlit
