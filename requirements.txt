@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn
+httpie
+requests
+httpx
+pytest
+flask
+transformers
+torch
